@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khám Sức Khỏe Định Kỳ Doanh Nghiệp Cần Thơ</title>
+<style>
+:root{--navy:#102d46;--teal:#159b86;--ink:#183247;--muted:#6d8292;--line:#e2eaf0;--bg:#f3f7fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,Arial,sans-serif;color:var(--ink)}
+.shell{max-width:1040px;margin:32px auto;padding:0 18px}
+.hero{background:linear-gradient(120deg,#102d46,#18536a);color:#fff;padding:30px 34px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff22;border-radius:50%;right:-50px;top:-110px;box-shadow:0 0 0 35px #ffffff0b,0 0 0 70px #ffffff08}
+.brand{font-weight:800;letter-spacing:1.5px;font-size:17px}.brand small{display:block;color:#b9d4df;font-size:11px;font-weight:500;letter-spacing:1px;margin-top:5px}
+.hero h1{font-size:clamp(25px,4vw,36px);margin:28px 0 9px;max-width:700px}.hero p{color:#d1e1e9;max-width:650px;line-height:1.6;margin:0}
+.content{background:#fff;padding:30px 34px;border-radius:0 0 22px 22px;box-shadow:0 14px 40px #16364d12}
+.section{margin:0 0 28px}.section-title{font-size:17px;font-weight:750;margin:0 0 16px;display:flex;align-items:center;gap:10px}.num{background:#e7f5f2;color:#128873;border-radius:9px;padding:7px 10px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:650;color:#415a6c}
+input,textarea{font:inherit;border:1px solid #d8e2e9;border-radius:10px;padding:12px 13px;background:#fff;color:var(--ink);outline:none;width:100%}input:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #159b8618}input[type=file]{font-size:13px}textarea{resize:vertical;min-height:84px}
+.packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.package{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:10px;align-items:flex-start;min-height:126px;cursor:pointer;transition:.2s}.package:has(input:checked){border-color:var(--teal);background:#f0faf8;box-shadow:0 0 0 2px #159b8610}.package input{width:17px;height:17px;margin-top:3px;accent-color:var(--teal)}.package strong{display:block;font-size:14px;line-height:1.4}.package span{display:block;font-size:12px;color:var(--muted);line-height:1.5;margin-top:7px}
+.hidden{display:none!important}.upload{margin-top:14px;padding:15px;background:#f5f8fa;border-radius:12px}.people{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.person{padding:15px;background:#f5f8fa;border-radius:13px}.person label{display:block;margin-bottom:9px}.totalpeople{display:flex;align-items:center;justify-content:space-between;background:#eaf7f4;padding:16px;border-radius:13px;font-weight:700}.totalpeople b{font-size:27px;color:#128873}
+.locations{display:grid;grid-template-columns:1fr 1fr;gap:12px}.location{border:1px solid var(--line);border-radius:13px;padding:16px;cursor:pointer}.location:has(input:checked){border:2px solid var(--teal);background:#f0faf8;padding:15px}.location input{width:auto;accent-color:var(--teal)}.location strong{display:block;margin:0 0 5px}.location small{color:var(--muted);line-height:1.5}
+.summary{background:#f4f8fa;border:1px solid var(--line);border-radius:16px;padding:20px}.summary h3{margin:0 0 15px;font-size:16px}.sumrow{display:flex;justify-content:space-between;gap:15px;padding:9px 0;border-bottom:1px solid #e1e9ee;font-size:14px}.sumrow:last-of-type{border:0}.sumrow span{color:var(--muted)}.fee{font-size:23px;color:#128873;font-weight:800}.note{font-size:12px;color:var(--muted);line-height:1.5;margin:12px 0 0}
+button{border:0;border-radius:11px;padding:14px 20px;font-weight:750;font-size:14px;cursor:pointer}.primary{background:var(--navy);color:#fff;width:100%;margin-top:18px}.primary:hover{background:#194766}.primary:disabled{opacity:.45;cursor:not-allowed}.footer{text-align:center;color:#b9ced9;background:#102d46;padding:22px;border-radius:0 0 18px 18px;font-size:12px;line-height:1.7}.footer strong{color:#fff;letter-spacing:1px}.hint{font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:700px){.shell{margin:12px auto;padding:0 10px}.hero,.content{padding:23px 18px}.packages{grid-template-columns:1fr}.package{min-height:auto}.grid,.locations{grid-template-columns:1fr}.people{grid-template-columns:1fr 1fr}.people .totalpeople{grid-column:1/-1}.sumrow{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="hero">
+  <h1>Khám Sức Khỏe Định Kỳ Doanh Nghiệp Cần Thơ</h1>
+  <p>Giải pháp chăm sóc sức khỏe toàn diện cho đội ngũ nhân sự. Điền thông tin để nhận tư vấn và báo giá phù hợp với doanh nghiệp.</p>
+</header>
+<main class="content">
+<form id="quoteForm">
+<input id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<section class="section">
+<h2 class="section-title"><span class="num">01</span> Thông tin doanh nghiệp</h2>
+<div class="grid">
+<div class="field full"><label for="company">Tên doanh nghiệp *</label><input id="company" required placeholder="Nhập tên đầy đủ doanh nghiệp"></div>
+<div class="field"><label for="tax">Mã số thuế</label><input id="tax" placeholder="Nhập mã số thuế"></div>
+<div class="field"><label for="address">Địa chỉ doanh nghiệp *</label><input id="address" required placeholder="Số nhà, đường, phường/xã, tỉnh/thành"></div>
+<div class="field"><label for="phone">Số điện thoại *</label><input id="phone" required type="tel" placeholder="09xx xxx xxx"></div>
+<div class="field"><label for="email">Email *</label><input id="email" required type="email" placeholder="email@company.vn"></div>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title"><span class="num">02</span> Lựa chọn gói khám</h2>
+<div class="packages">
+<label class="package"><input type="checkbox" name="package" value="Gói khám sức khỏe cơ bản theo Thông tư 25/BYT" checked><div><strong>Gói khám sức khỏe cơ bản</strong><span>Theo danh mục Thông tư 25/BYT. Danh mục áp dụng sẽ được Phòng khám xác nhận khi tư vấn.</span></div></label>
+<label class="package"><input type="checkbox" name="package" value="Gói khám an toàn vệ sinh thực phẩm"><div><strong>Gói khám an toàn vệ sinh thực phẩm</strong><span>Phù hợp nhà hàng, khách sạn, bếp ăn tập thể, cơ sở chế biến và kinh doanh thực phẩm.</span></div></label>
+<label class="package"><input type="checkbox" name="package" value="Gói khám thiết kế theo yêu cầu" id="custom"><div><strong>Gói khám thiết kế theo yêu cầu</strong><span>Thiết kế danh mục theo đặc thù công việc, vị trí lao động và yêu cầu riêng.</span></div></label>
+</div>
+<div class="upload hidden" id="uploadWrap"><div class="field"><label for="file">Tải lên danh mục khám yêu cầu *</label><input id="file" type="file" accept=".xlsx,.xls,.csv,.pdf,.doc,.docx"><div class="hint">Định dạng hỗ trợ: Excel, CSV, PDF, Word. Tối đa 10 MB.</div></div></div>
+</section>
+<section class="section">
+<h2 class="section-title"><span class="num">03</span> Số lượng nhân sự khám</h2>
+<div class="people">
+<div class="person"><label for="male">Số lượng nam</label><input id="male" type="number" min="0" step="1" value="0"></div>
+<div class="person"><label for="female">Số lượng nữ</label><input id="female" type="number" min="0" step="1" value="0"></div>
+<div class="totalpeople"><span>Tổng nhân sự</span><b id="total">0</b></div>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title"><span class="num">04</span> Ngân sách dự kiến</h2>
+<div class="field"><label for="budget">Ngân sách mong muốn của doanh nghiệp</label><input id="budget" placeholder="Ví dụ: 100.000.000 VNĐ"></div>
+</section>
+<section class="section">
+<h2 class="section-title"><span class="num">05</span> Địa điểm tổ chức khám</h2>
+<div class="locations">
+<label class="location"><input type="radio" name="location" value="Tại phòng khám" checked> <strong>Khám tại phòng khám</strong><small>Doanh nghiệp đưa nhân viên đến khám tại phòng khám.</small></label>
+<label class="location"><input type="radio" name="location" value="Tại doanh nghiệp"> <strong>Khám tại doanh nghiệp</strong><small>Đội ngũ y tế đến khám trực tiếp tại đơn vị. Cộng phí tổ chức 5.000.000 đồng.</small></label>
+</div>
+</section>
+<section class="section">
+<h2 class="section-title"><span class="num">06</span> Yêu cầu bổ sung</h2>
+<div class="field"><label for="notes">Thông tin khác (nếu có)</label><textarea id="notes" placeholder="Thời gian dự kiến, địa điểm khám, yêu cầu xuất hóa đơn hoặc yêu cầu khác..."></textarea></div>
+</section>
+<section class="section">
+<h2 class="section-title"><span class="num">07</span> Tổng hợp yêu cầu báo giá</h2>
+<div class="summary">
+<h3>Thông tin dự toán</h3>
+<div class="sumrow"><span>Doanh nghiệp</span><strong id="sCompany">Chưa nhập</strong></div>
+<div class="sumrow"><span>Gói khám</span><strong id="sPackages" style="text-align:right">Chưa chọn</strong></div>
+<div class="sumrow"><span>Nam / Nữ</span><strong id="sPeople">0 / 0</strong></div>
+<div class="sumrow"><span>Tổng nhân sự</span><strong id="sTotal">0 người</strong></div>
+<div class="sumrow"><span>Địa điểm khám</span><strong id="sLocation">Tại phòng khám</strong></div>
+<div class="sumrow"><span>Phí tổ chức</span><strong id="sFee">0 ₫</strong></div>
+<div class="sumrow"><span>Ngân sách dự kiến</span><strong id="sBudget">Chưa cung cấp</strong></div>
+<div class="sumrow"><span>Tổng phí cố định</span><strong class="fee" id="sGrand">0 ₫</strong></div>
+<p class="note">Phí tổ chức là khoản cố định khi khám tại doanh nghiệp. Chưa bao gồm chi phí khám từng nhân viên. Báo giá chính thức được xác nhận theo danh mục, số lượng và phạm vi dịch vụ.</p>
+</div>
+<button class="primary" type="submit">Gửi yêu cầu báo giá</button>
+<div class="hint" id="status" role="status" aria-live="polite"></div>
+</section>
+</form>
+</main>
+<footer class="footer"><strong>KHÁM SỨC KHỎE ĐỊNH KỲ DOANH NGHIỆP CẦN THƠ</strong><br>Giải pháp chăm sóc sức khỏe doanh nghiệp tại Cần Thơ và khu vực miền Tây.</footer>
+</div>
+<script>
+// DÁN ĐƯỜNG DẪN WEB APP GOOGLE APPS SCRIPT VÀO ĐÂY (kết thúc bằng /exec)
+const SEND_URL='';
+const $=id=>document.getElementById(id);
+const money=n=>new Intl.NumberFormat('vi-VN').format(n)+' ₫';
+function selectedPackages(){return [...document.querySelectorAll('input[name="package"]:checked')].map(x=>x.value)}
+function update(){
+ const male=Math.max(0,Number($('male').value)||0), female=Math.max(0,Number($('female').value)||0), total=male+female;
+ const loc=document.querySelector('input[name="location"]:checked').value, fee=loc==='Tại doanh nghiệp'?5000000:0, pkgs=selectedPackages();
+ $('total').textContent=total.toLocaleString('vi-VN');
+ $('uploadWrap').classList.toggle('hidden',!$('custom').checked);
+ $('sCompany').textContent=$('company').value||'Chưa nhập';
+ $('sPackages').textContent=pkgs.length?pkgs.join(', '):'Chưa chọn';
+ $('sPeople').textContent=male.toLocaleString('vi-VN')+' / '+female.toLocaleString('vi-VN');
+ $('sTotal').textContent=total.toLocaleString('vi-VN')+' người';
+ $('sLocation').textContent=loc;
+ $('sFee').textContent=money(fee);
+ $('sGrand').textContent=money(fee);
+ $('sBudget').textContent=$('budget').value||'Chưa cung cấp';
+}
+document.querySelectorAll('input,textarea').forEach(el=>el.addEventListener('input',update));
+document.querySelectorAll('input[type=checkbox],input[type=radio]').forEach(el=>el.addEventListener('change',update));
+const toBase64=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=no;r.readAsDataURL(f)});
+$('quoteForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const male=Number($('male').value)||0, female=Number($('female').value)||0;
+ const custom=$('custom').checked, file=custom?$('file').files[0]:null;
+ if(!selectedPackages().length)return alert('Vui lòng chọn ít nhất một gói khám.');
+ if(custom&&!file)return alert('Vui lòng tải lên danh mục khám theo yêu cầu.');
+ if(file&&file.size>10*1024*1024)return alert('Tệp quá lớn. Vui lòng chọn tệp tối đa 10 MB.');
+ if(male+female<=0)return alert('Vui lòng nhập số lượng nhân sự khám.');
+ if(!SEND_URL){$('status').textContent='Trang chưa được cấu hình nơi nhận (SEND_URL).';return}
+ const btn=e.submitter||document.querySelector('.primary');
+ btn.disabled=true;btn.textContent='Đang gửi...';$('status').textContent='';
+ try{
+  const data={website:$('website').value,company:$('company').value,tax:$('tax').value,address:$('address').value,phone:$('phone').value,email:$('email').value,packages:selectedPackages(),male,female,budget:$('budget').value,location:document.querySelector('input[name="location"]:checked').value,notes:$('notes').value,file:file?{name:file.name,data:await toBase64(file)}:null};
+  // text/plain để trình duyệt không chặn yêu cầu (CORS) khi gọi Apps Script
+  const res=await fetch(SEND_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});
+  const out=await res.json();
+  if(!out.ok)throw new Error(out.error);
+  $('quoteForm').reset();update();
+  $('status').textContent='Đã gửi yêu cầu. Phòng khám sẽ liên hệ với quý doanh nghiệp sớm.';
+ }catch(err){$('status').textContent='Chưa gửi được: '+err.message+'. Thông tin vẫn được giữ, vui lòng thử lại.'}
+ finally{btn.disabled=false;btn.textContent='Gửi yêu cầu báo giá'}
+});
+update();
+</script>
+</body>
+</html>
